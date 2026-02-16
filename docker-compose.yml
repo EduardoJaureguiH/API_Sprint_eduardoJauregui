@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: api-alumnos
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./api:/app/api
+    environment:
+      - NODE_ENV=development

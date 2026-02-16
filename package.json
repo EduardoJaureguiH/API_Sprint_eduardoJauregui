@@ -1,0 +1,12 @@
+{
+  "name": "api-alumnos",
+  "version": "1.0.0",
+  "description": "API REST para gestionar alumnos",
+  "main": "api/servidor.js",
+  "scripts": {
+    "start": "node api/servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
